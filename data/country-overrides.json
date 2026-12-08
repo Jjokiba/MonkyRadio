@@ -1,0 +1,91 @@
+{
+  "codes": {
+    "Azores": "PT-20",
+    "Madeira": "PT-30",
+    "Tahiti": "PF",
+    "Collectivity of Saint Martin": "MF",
+    "Bailiwick of Guernsey": "GG",
+    "Bailiwick of Jersey": "JE",
+    "Guiné-Bissau": "GW",
+    "Myanmar (Burma)": "MM",
+    "Saint Helena": "SH",
+    "U.S. Virgin Islands": "VI",
+    "Democratic Republic of the Congo": "CD",
+    "Saint-Pierre et Miquelon": "PM"
+  },
+  "extra": {
+    "PT-20": {
+      "namePt": "Açores",
+      "capital": [
+        "Ponta Delgada"
+      ]
+    },
+    "PT-30": {
+      "namePt": "Madeira",
+      "capital": [
+        "Funchal"
+      ]
+    }
+  },
+  "aliases": {
+    "US": [
+      "EUA",
+      "Estados Unidos da América",
+      "USA"
+    ],
+    "GB": [
+      "Inglaterra",
+      "Grã-Bretanha"
+    ],
+    "NL": [
+      "Holanda"
+    ],
+    "CZ": [
+      "República Tcheca",
+      "Chéquia"
+    ],
+    "AE": [
+      "Emirados"
+    ],
+    "MM": [
+      "Birmânia"
+    ],
+    "SZ": [
+      "Suazilândia"
+    ],
+    "CD": [
+      "Congo",
+      "RDC"
+    ],
+    "CG": [
+      "Congo",
+      "Congo-Brazzaville"
+    ],
+    "KR": [
+      "Coreia"
+    ],
+    "KP": [
+      "Coreia"
+    ],
+    "PF": [
+      "Taiti",
+      "Tahiti"
+    ],
+    "CI": [
+      "Costa do Marfim"
+    ],
+    "TL": [
+      "Timor Leste"
+    ],
+    "VA": [
+      "Vaticano"
+    ]
+  },
+  "names": {
+    "CD": "República Democrática do Congo",
+    "HK": "Hong Kong",
+    "MO": "Macau",
+    "MM": "Mianmar",
+    "PS": "Palestina"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "Moscow": [
+    "Moscou"
+  ],
+  "New York NY": [
+    "Nova York",
+    "Nova Iorque",
+    "New York City",
+    "NY"
+  ],
+  "Amsterdam": [
+    "Amsterdã"
+  ],
+  "Rotterdam": [
+    "Roterdã"
+  ],
+  "Dublin": [
+    "Dublin"
+  ],
+  "Stuttgart": [
+    "Stuttgart"
+  ],
+  "San Francisco CA": [
+    "São Francisco",
+    "San Francisco"
+  ],
+  "Thessaloniki": [
+    "Tessalônica",
+    "Salônica"
+  ],
+  "Medellín": [
+    "Medellín"
+  ],
+  "Monterrey": [
+    "Monterrey"
+  ],
+  "Córdoba": [
+    "Córdoba"
+  ],
+  "Bangkok": [
+    "Bangkok"
+  ],
+  "Barranquilla": [
+    "Barranquilla"
+  ],
+  "Guayaquil": [
+    "Guayaquil"
+  ],
+  "Kampala": [
+    "Kampala"
+  ],
+  "Cape Town": [
+    "Cidade do Cabo"
+  ],
+  "Panama City": [
+    "Cidade do Panamá",
+    "Panamá"
+  ],
+  "Utrecht": [
+    "Utrecht"
+  ],
+  "Mumbai": [
+    "Mumbai",
+    "Bombaim"
+  ],
+  "Leipzig": [
+    "Leipzig"
+  ],
+  "Bilbao": [
+    "Bilbao"
+  ],
+  "The Hague": [
+    "Haia"
+  ],
+  "Los Angeles CA": [
+    "Los Angeles",
+    "LA"
+  ],
+  "Washington DC": [
+    "Washington",
+    "Washington D.C."
+  ],
+  "Montréal": [
+    "Montreal"
+  ],
+  "Santo Domingo": [
+    "Santo Domingo",
+    "São Domingos"
+  ],
+  "Kyiv": [
+    "Kiev",
+    "Kyiv"
+  ],
+  "Philadelphia PA": [
+    "Filadélfia"
+  ],
+  "New Orleans LA": [
+    "Nova Orleans"
+  ],
+  "Jakarta": [
+    "Jacarta"
+  ],
+  "Tehran": [
+    "Teerã"
+  ],
+  "Baghdad": [
+    "Bagdá"
+  ],
+  "Riyadh": [
+    "Riad"
+  ],
+  "Hanoi": [
+    "Hanói"
+  ],
+  "Ho Chi Minh City": [
+    "Cidade de Ho Chi Minh",
+    "Saigon"
+  ],
+  "Seoul": [
+    "Seul"
+  ],
+  "Tokyo": [
+    "Tóquio"
+  ],
+  "Copenhagen": [
+    "Copenhague"
+  ],
+  "Helsinki": [
+    "Helsinque",
+    "Helsinki"
+  ],
+  "Tel Aviv-Yafo": [
+    "Tel Aviv"
+  ],
+  "Jerusalem": [
+    "Jerusalém"
+  ],
+  "Frankfurt": [
+    "Frankfurt"
+  ],
+  "Basel": [
+    "Basileia"
+  ],
+  "Antwerp": [
+    "Antuérpia"
+  ],
+  "Kraków": [
+    "Cracóvia"
+  ],
+  "Gdańsk": [
+    "Gdansk"
+  ],
+  "Tbilisi": [
+    "Tbilisi"
+  ],
+  "Singapore": [
+    "Singapura"
+  ],
+  "Reykjavík": [
+    "Reykjavik",
+    "Reiquiavique"
+  ],
+  "Hong Kong": [
+    "Hong Kong"
+  ],
+  "Macau": [
+    "Macau"
+  ],
+  "Saint George's": [
+    "Saint George's"
+  ],
+  "Castries City": [
+    "Castries"
+  ],
+  "Prishtina": [
+    "Pristina"
+  ],
+  "Monaco": [
+    "Mônaco"
+  ]
+}

@@ -1,0 +1,15 @@
+services:
+  bot:
+    build: .
+    env_file: .env
+    environment:
+      FFMPEG_PATH: /usr/bin/ffmpeg # Wins over an empty value in .env.
+      FAVORITES_PATH: /app/storage/favorites.json
+    volumes:
+      - favorites:/app/storage # Survives rebuilding the container.
+    init: true # Reaps finished ffmpeg processes and forwards stop signals.
+    restart: unless-stopped
+    # No ports: the bot only makes outgoing connections.
+
+volumes:
+  favorites:
